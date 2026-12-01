@@ -1,0 +1,86 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background: white;
+  margin: 0;
+}
+
+header {
+  text-align: left;
+  background: red;
+  color: white;
+  padding: 30px;
+  border-bottom: 8px solid black;
+}
+
+.searchArea {
+  position: relative;
+  height: 0;
+  z-index: 2;
+}
+
+#fetchBtn {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 8px solid black;
+  background: skyblue;
+  cursor: pointer;
+  padding: 0;
+  position: absolute;
+  top: -133px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.searchArea input {
+  position: absolute;
+  top: -110px;
+  left: calc(50% + 85px);
+  padding: 12px;
+  width: 240px;
+  border: 8px solid black;
+}
+
+#pokemonContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.pokemonCard {
+  background: white;
+  border: 2px solid red;
+  margin: 10px;
+  padding: 15px;
+  width: 160px;
+  border-radius: 10px;
+}
+
+.pokemonCard img {
+  width: 120px;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+}
+
+button {
+  cursor: pointer;
+}
+
+.pokemonCard {
+  animation: appear 0.5s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
